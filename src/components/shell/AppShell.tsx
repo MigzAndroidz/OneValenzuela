@@ -1,19 +1,18 @@
 "use client";
 
-import { Menu, Search, Waves, X } from "lucide-react";
+import { Menu, Waves, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Emblem } from "@/components/brand/Emblem";
 import { AlertPill } from "@/components/emergency/AlertPill";
-import { SearchTrigger, useSearchPalette } from "@/components/search/SearchProvider";
+import { InlineSearch } from "@/components/search/InlineSearch";
 import { SiteFooter } from "@/components/SiteFooter";
 import { useLang } from "@/lib/i18n/LanguageProvider";
 import { SidebarContent } from "./Sidebar";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { t } = useLang();
-  const { openPalette } = useSearchPalette();
   const pathname = usePathname();
   const [drawer, setDrawer] = useState(false);
   const [lastPath, setLastPath] = useState(pathname);
@@ -95,15 +94,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </p>
 
           <div className="ml-auto flex items-center gap-2">
-            <SearchTrigger className="hidden w-72 md:flex xl:w-80" />
-            <button
-              type="button"
-              onClick={openPalette}
-              aria-label={t("searchLabel")}
-              className="grid size-10 place-items-center rounded-xl border border-slate-200 text-vz-blue md:hidden"
-            >
-              <Search className="size-[18px]" aria-hidden />
-            </button>
+            <InlineSearch variant="compact" className="hidden w-72 md:block xl:w-80" />
             <Link
               href="/emergency#flood"
               className="hidden items-center gap-1.5 rounded-xl border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-bold text-teal-800 transition hover:bg-teal-100 sm:inline-flex"
@@ -114,6 +105,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <AlertPill compact />
             </span>
           </div>
+        </div>
+        <div className="px-4 pb-3 sm:px-6 md:hidden">
+          <InlineSearch variant="compact" />
         </div>
       </header>
 

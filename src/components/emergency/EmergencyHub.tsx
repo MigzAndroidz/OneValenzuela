@@ -68,7 +68,7 @@ export function EmergencyHub({ variant = "landing" }: { variant?: "landing" | "w
                   <span className="block truncate text-sm font-bold">{l(h.short)}</span>
                   <span className="block truncate text-xs text-blue-100/80">{l(h.detail)}</span>
                 </span>
-                <span className="font-display text-lg font-extrabold tracking-tight tabular-nums">{n.display}</span>
+                <span className="font-display text-lg font-extrabold tracking-tight whitespace-nowrap tabular-nums">{n.display}</span>
                 <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-vz-red transition group-hover:bg-red-500">
                   <Phone className="size-3.5" aria-hidden />
                   <span className="sr-only">
@@ -84,7 +84,7 @@ export function EmergencyHub({ variant = "landing" }: { variant?: "landing" | "w
                   {l(h.short)}
                   <span className="text-blue-200/80"> · {l(h.detail)}</span>
                 </span>
-                <span className="font-display font-bold tabular-nums">{n.display}</span>
+                <span className="font-display font-bold whitespace-nowrap tabular-nums">{n.display}</span>
               </a>
             </li>
           );

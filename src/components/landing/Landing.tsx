@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { BarangayFinder } from "@/components/barangays/BarangayFinder";
 import { EmergencyHub } from "@/components/emergency/EmergencyHub";
-import { HeroSearch } from "@/components/search/HeroSearch";
+import { InlineSearch } from "@/components/search/InlineSearch";
 import type { AudienceId } from "@/data/tasks";
 import { useLang } from "@/lib/i18n/LanguageProvider";
 import { NumbersCard } from "./NumbersCard";
@@ -32,7 +32,7 @@ export function Landing() {
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-lg text-slate-600 sm:text-xl">{t("heroSubtitle")}</p>
         <div className="mt-8">
-          <HeroSearch />
+          <InlineSearch variant="hero" />
         </div>
         <div className="mt-6 flex justify-center">
           <AudienceTabs value={audience} onChange={setAudience} />
@@ -40,7 +40,7 @@ export function Landing() {
       </section>
 
       <section aria-label="City hub" className="border-t border-slate-200 bg-slate-50 px-4 py-10 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_minmax(0,1fr)]">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_minmax(0,1fr)]">
           <QuickTasks audience={audience} />
           <div className="flex min-w-0 flex-col gap-5">
             <BarangayFinder />

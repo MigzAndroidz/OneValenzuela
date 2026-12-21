@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Compass, CornerDownLeft, FileText, Landmark, MapPin, Phone } from "lucide-react";
+import { BookOpen, Compass, FileText, Landmark, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 import { useLang } from "@/lib/i18n/LanguageProvider";
 import type { DictKey } from "@/lib/i18n/dictionary";
@@ -82,9 +82,7 @@ export function SearchResults({ id, results, active, onHover, onSelect, query, o
               </span>
               <span className="hidden shrink-0 rounded-md bg-slate-100 px-2 py-0.5 text-[10px] font-bold tracking-wide text-slate-600 uppercase sm:inline">
                 {t(k.label)}
-              </span>
-              {isActive ? <CornerDownLeft className="hidden size-4 shrink-0 text-slate-400 sm:block" aria-hidden /> : null}
-            </Link>
+              </span>            </Link>
           </li>
         );
       })}

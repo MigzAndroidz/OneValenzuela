@@ -27,7 +27,7 @@ export function About() {
         <h2 id="credits-title" className="font-display mb-3 text-lg font-bold text-slate-900">
           {t("photoCredits")}
         </h2>
-        <ul className="grid gap-3 md:grid-cols-2" data-testid="photo-credits">
+        <ul className="grid grid-cols-1 gap-3 md:grid-cols-2" data-testid="photo-credits">
           {ALL_PHOTOS.map((p) => (
             <li key={p.src} className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm">
               <div className="relative size-20 shrink-0 overflow-hidden rounded-xl bg-slate-200">

@@ -23,7 +23,7 @@ export function ServiceDirectory() {
 
   return (
     <div>
-      <div className="sticky top-16 z-10 -mx-4 mb-6 border-b border-slate-200/70 bg-white/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+      <div className="z-10 -mx-4 mb-6 md:sticky md:top-16 border-b border-slate-200/70 bg-white/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           <label className="flex flex-1 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 focus-within:border-blue-300 focus-within:ring-4 focus-within:ring-blue-100">
             <Search className="size-4 text-vz-blue" aria-hidden />
